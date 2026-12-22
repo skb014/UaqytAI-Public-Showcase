@@ -46,11 +46,27 @@ A full breakdown is in [`docs/features.md`](docs/features.md).
 
 ## Screenshots
 
+### Inside the app
+
+**AI assistant & workspace** — one place for every lesson material:
+
+![Workspace](screenshots/app-overview.png)
+
+**Lesson generator** — a topic in, a ready Word lesson plan out:
+
+![Lesson generator](screenshots/lesson-generator.png)
+
+| Educational games | Presentation designs |
+|---|---|
+| ![Games](screenshots/educational-games.png) | ![Presentations](screenshots/presentations.png) |
+
+### Public website
+
 | Features | Pricing |
 |---|---|
 | ![Features](screenshots/features.png) | ![Pricing](screenshots/pricing.png) |
 
-*The screenshots above are from the live public website. In-app screens are not shown to keep user data private.*
+*In-app screenshots are from a local demo instance with a demo account and contain no real user data. Website screenshots are from the live public site.*
 
 ---
 
